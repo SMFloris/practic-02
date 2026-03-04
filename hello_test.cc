@@ -17,7 +17,7 @@ TEST(UserClientTest, UserClientIntegrationNotFound) {
   EXPECT_EQ(nullptr, user);
 }
 
-TEST(UserClientTest, UserClientIntegration) {
+TEST(UserClientTest, UserClientIntegrationFirstUser) {
   MockClient cli("http://jsonplaceholder.typicode.com");
   auto userClient = new UserClient(&cli);
   auto user = userClient->getUser(1);

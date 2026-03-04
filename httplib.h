@@ -2390,7 +2390,7 @@ public:
   bool is_valid() const;
 
   // clang-format off
-  Result Get(const std::string &path, DownloadProgress progress = nullptr);
+  virtual Result Get(const std::string &path, DownloadProgress progress = nullptr);
   Result Get(const std::string &path, ContentReceiver content_receiver, DownloadProgress progress = nullptr);
   Result Get(const std::string &path, ResponseHandler response_handler, ContentReceiver content_receiver, DownloadProgress progress = nullptr);
   Result Get(const std::string &path, const Headers &headers, DownloadProgress progress = nullptr);
