@@ -19,12 +19,14 @@ enable_testing()
 add_executable(
   hello_test
   user.cc
+  gclient_mock.hpp
   client_mock.cc
   user_client.cc
   hello_test.cc
 )
 target_link_libraries(
   hello_test
+  GTest::gmock_main
   GTest::gtest_main
 )
 
